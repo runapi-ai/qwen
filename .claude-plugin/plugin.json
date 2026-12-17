@@ -3,8 +3,6 @@
   "version": "0.1.1",
   "description": "RunAPI Qwen API skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
   "skills": [
-    {
-      "path": "skills/qwen/SKILL.md"
-    }
+    "./skills/qwen"
   ]
 }
