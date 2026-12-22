@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.1.2](https://github.com/runapi-ai/qwen/releases/tag/v0.1.2) - 2026-12-22
+
+### Added
+- Add Qwen4-Max text model discovery with Chat Completions and basic text compatibility protocols.
+
+
 ## [v0.1.1](https://github.com/runapi-ai/qwen/releases/tag/v0.1.1) - 2026-10-15
 
 ### Added
@@ -8,4 +14,3 @@
 ### Removed
 - Drop qwen3-next-80b-a3b-instruct, which RunAPI no longer serves.
   Migration: Use qwen3-coder-next for coding work or qwen3.6-35b-a3b for general text requests.
-

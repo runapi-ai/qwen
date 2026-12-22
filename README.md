@@ -90,6 +90,7 @@ Get a RunAPI API Key at <https://runapi.ai/api_keys>.
 
 | Model ID | Notes |
 |---|---|
+| `qwen4-max` | — |
 | `qwen3.6-27b` | Dense agentic coding and reasoning; image input on Chat Completions |
 | `qwen3.6-35b-a3b` | Efficient MoE coding and reasoning; image input on Chat Completions |
 | `qwen3.5-397b-a17b` | Largest Qwen3.5 open-weight model; image input on Chat Completions |
@@ -126,3 +127,9 @@ return their reasoning in `reasoning_content` next to the final `content`.
 ## License
 
 Licensed under the Apache License, Version 2.0.
+
+## qwen4-max
+
+Use `qwen4-max` for text Chat Completions, streaming, reasoning, function tools and structured output. Responses, Anthropic Messages and Gemini contents use basic text compatibility bridges; images and hosted tools are unavailable on this model. Read the current capability contract before moving protocol-specific controls between clients.
+
+[Pricing](https://runapi.ai/models/qwen/qwen4-max)
